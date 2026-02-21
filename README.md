@@ -110,8 +110,10 @@ The **Suspicion Score ($S$)** is calculated using a priority-weighted formula:
 ---
 
 ## 👥 Team Members
-- **Abhay Sharma** - Lead Engineer (Graph Algorithms & Full-Stack Architecture)
-- **[Insert Team Members]**
+- **Prateek Chand**
+- **Abhay Sharma**
+- **Yuvraj Dev**
+- **Rakhi Kumari**
 
 ---
 
